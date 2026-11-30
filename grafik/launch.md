@@ -12,7 +12,7 @@ Launcha på montramarkets.xyz/launch. Allt på kortet låses vid launch: namn, s
 | Website | https://holdneutral.xyz |
 | X | https://x.com/HoldNeutral |
 
-**Description (max 600, 328 tecken):**
+**Description (max 600, 298 tecken):**
 
 Every bag on Montra is priced in HYPE, so every bag is two bets: the coin and HYPE. NEUTRAL is the hedge desk for Montra holders. Paste a wallet, see your HYPE exposure and get the exact Hyperliquid short that takes it out. Read-only, live data, nothing to sign. Auto-hedge from Elysium comes next.
 
