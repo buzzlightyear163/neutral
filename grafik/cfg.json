@@ -1,0 +1,17 @@
+{
+  "name": "NEUTRAL",
+  "ticker": "NEUTRAL",
+  "tagline": "Hold the coin. Not the HYPE.",
+  "h1_a": "Hold the coin.",
+  "h1_b": "Not the HYPE.",
+  "sub": "See the HYPE risk in your Montra bags and the exact Hyperliquid short that takes it out.",
+  "banner_sub": "The hedge desk for Montra bags. Read-only, live from Hyperliquid.",
+  "domain": "holdneutral.xyz",
+  "theme": "arctic",
+  "type": "inter",
+  "look": "field",
+  "pfp": "dark",
+  "flat": true,
+  "clouds": false,
+  "mark": "<svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M3 11a9 9 0 0 1 18 0z\" fill=\"currentColor\"/><path d=\"M3 13.6h18a9 9 0 0 1-18 0z\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/></svg>"
+}
