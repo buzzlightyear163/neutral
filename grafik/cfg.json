@@ -13,5 +13,5 @@
   "pfp": "dark",
   "flat": true,
   "clouds": false,
-  "mark": "<svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M3 11a9 9 0 0 1 18 0z\" fill=\"currentColor\"/><path d=\"M3 13.6h18a9 9 0 0 1-18 0z\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/></svg>"
+  "mark": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\"><path d=\"M2.6 12C5 4.6 9.6 4.6 12 12S19 19.4 21.4 12\" stroke-width=\"2.1\"/><path d=\"M2.6 12C5 19.4 9.6 19.4 12 12S19 4.6 21.4 12\" stroke-width=\"2.1\" stroke-opacity=\".55\"/><path d=\"M1.4 12H22.6\" stroke-width=\"2.9\" stroke=\"var(--accent,currentColor)\"/></svg>"
 }

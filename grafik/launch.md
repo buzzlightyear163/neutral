@@ -8,7 +8,7 @@ Launcha på montramarkets.xyz/launch. Allt på kortet låses vid launch: namn, s
 |---|---|
 | Name (max 48) | NEUTRAL |
 | Symbol (max 16) | NEUTRAL |
-| Image (max 2 MB) | pfp.png (1,4 MB) |
+| Image (max 2 MB) | pfp.png (0,7 MB) |
 | Website | https://holdneutral.xyz |
 | X | https://x.com/HoldNeutral |
 

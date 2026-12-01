@@ -492,7 +492,7 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 <body class="l-split">
 
 <nav class="pillnav top" aria-label="Main">
-  <a class="brand" href="#top"><svg viewBox="0 0 24 24" fill="none"><path d="M3 11a9 9 0 0 1 18 0z" fill="currentColor"/><path d="M3 13.6h18a9 9 0 0 1-18 0z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> <span data-name></span></a>
+  <a class="brand" href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M2.6 12C5 4.6 9.6 4.6 12 12S19 19.4 21.4 12" stroke-width="2.1"/><path d="M2.6 12C5 19.4 9.6 19.4 12 12S19 4.6 21.4 12" stroke-width="2.1" stroke-opacity=".55"/><path d="M1.4 12H22.6" stroke-width="2.9" stroke="var(--accent,currentColor)"/></svg> <span data-name></span></a>
   <a class="ln" href="#desk">Hedge desk</a>
   <a class="ln" href="#how">How it works</a>
   <a class="ln" href="#token" data-ticker>$TICKER</a>
@@ -514,7 +514,7 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
       </div>
       <div class="stage">
         <div class="window desk" id="desk">
-          <div class="bar-t"><span class="who"><svg viewBox="0 0 24 24" fill="none"><path d="M3 11a9 9 0 0 1 18 0z" fill="currentColor"/><path d="M3 13.6h18a9 9 0 0 1-18 0z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> <span data-name></span> <small>Hedge desk</small></span><span class="dot hl-dot">Loading</span></div>
+          <div class="bar-t"><span class="who"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M2.6 12C5 4.6 9.6 4.6 12 12S19 19.4 21.4 12" stroke-width="2.1"/><path d="M2.6 12C5 19.4 9.6 19.4 12 12S19 4.6 21.4 12" stroke-width="2.1" stroke-opacity=".55"/><path d="M1.4 12H22.6" stroke-width="2.9" stroke="var(--accent,currentColor)"/></svg> <span data-name></span> <small>Hedge desk</small></span><span class="dot hl-dot">Loading</span></div>
           <div class="body">
             <form class="field" id="wform" autocomplete="off">
               <input id="wallet" spellcheck="false" placeholder="Paste an Elysium wallet" aria-label="Elysium wallet address">
@@ -678,7 +678,7 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 
   <footer class="foot wrap">
     <div class="row">
-      <span class="brand"><svg viewBox="0 0 24 24" fill="none"><path d="M3 11a9 9 0 0 1 18 0z" fill="currentColor"/><path d="M3 13.6h18a9 9 0 0 1-18 0z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> <span data-name></span></span>
+      <span class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M2.6 12C5 4.6 9.6 4.6 12 12S19 19.4 21.4 12" stroke-width="2.1"/><path d="M2.6 12C5 19.4 9.6 19.4 12 12S19 4.6 21.4 12" stroke-width="2.1" stroke-opacity=".55"/><path d="M1.4 12H22.6" stroke-width="2.9" stroke="var(--accent,currentColor)"/></svg> <span data-name></span></span>
       <nav><a href="#desk">Hedge desk</a><a href="#how">How it works</a><a href="#token">Token</a><a data-docs>Docs</a><a data-x>X</a><a data-buy>Montra</a></nav>
     </div>
     <p class="risk">NEUTRAL is an independent project on Elysium. Tokens on Montra trade in their own pool and can lose most or all of their value. Nothing here is financial advice. NEUTRAL shows numbers and does not trade for you. Perp shorts can be liquidated; check Hyperliquid's own figures before you open a position.</p>
@@ -1043,7 +1043,7 @@ const Desk = (() => {
     for (let gx = 12; gx < W; gx += 24) for (let gy = 12; gy < H; gy += 24) x.fillRect(gx, gy, 1.4, 1.4);
     x.globalAlpha = 1;
     // mark + name
-    x.save(); x.translate(64, 56); x.scale(44 / 24, 44 / 24); x.fillStyle = ink; x.fill(new Path2D("M3 11a9 9 0 0 1 18 0z")); x.strokeStyle = ink; x.lineWidth = 1.6; x.lineJoin = "round"; x.stroke(new Path2D("M3 13.6h18a9 9 0 0 1-18 0z")); x.restore();
+    x.save(); x.translate(64, 56); x.scale(44 / 24, 44 / 24); x.lineCap = "round"; x.strokeStyle = ink; x.lineWidth = 2.1; x.stroke(new Path2D("M2.6 12C5 4.6 9.6 4.6 12 12S19 19.4 21.4 12")); x.globalAlpha = .55; x.stroke(new Path2D("M2.6 12C5 19.4 9.6 19.4 12 12S19 4.6 21.4 12")); x.globalAlpha = 1; x.strokeStyle = acc; x.lineWidth = 2.9; x.stroke(new Path2D("M1.4 12H22.6")); x.restore();
     x.font = '600 30px "mk-head"'; x.letterSpacing = "-1px"; x.fillStyle = ink; x.fillText("NEUTRAL", 124, 89);
     x.textAlign = "right"; x.font = '500 15px "mk-mono"'; x.letterSpacing = "3px"; x.fillStyle = ink3; x.fillText("MY HYPE EXPOSURE", 1136, 86);
     if (c.demo) { x.fillStyle = acc; x.fillText("EXAMPLE BAG", 1136, 114); }
